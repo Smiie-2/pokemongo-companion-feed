@@ -1,0 +1,43 @@
+name: Publish live battle feed
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 */6 * * *"
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/configure-pages@v5
+      - name: Test feed normalization
+        run: python3 -m unittest discover -s tools -p "test_*.py"
+      - name: Generate and validate normalized feed
+        run: |
+          python3 tools/publish_meta_feed.py \
+            --game-data game-data/game-data-v2.json \
+            --output _site/live/v1
+          python3 -m json.tool _site/live/v1/manifest.json >/dev/null
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    needs: build
+    runs-on: ubuntu-latest
+    steps:
+      - name: Deploy feed
+        id: deployment
+        uses: actions/deploy-pages@v4

@@ -1,0 +1,12 @@
+{
+  "upstreamRepository": "https://github.com/PokeMiners/game_masters",
+  "upstreamCommit": "5ac6c0edd9315644d5ead8f45847157126ba73cd",
+  "retrievalDate": "2026-07-12",
+  "importer": "importer/src/main/java/org/gocompanion/importer/GameDataImporter.java",
+  "importerVersion": "2.3.0",
+  "normalizedDataHash": "677a87fa8e4ff5a8811cb93f45c2132218252c3b05fd8b4dc285e87e65da86b9",
+  "bundledFileHash": "779cb8f476e356be4de886ac5d60300227ae1601d90c3e4490b49b4df73e00e3",
+  "attribution": "Derived from PokeMiners Game Master data; game content remains property of its respective owners.",
+  "included": "Normalized textual and statistical reference data only.",
+  "excluded": "Artwork, icons, models, audio, raw assets, encounter geometry, and UI templates."
+}
