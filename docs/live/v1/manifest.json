@@ -1,0 +1,13 @@
+{
+  "generatedAt": "2026-07-24T14:09:55Z",
+  "metaRankings": {
+    "path": "meta-rankings.json",
+    "sha256": "aa79155e5a57c6f40c228093db10425fd76d7a03a284ed3f905ca5873b615207"
+  },
+  "raidBosses": {
+    "path": "raid-bosses.json",
+    "sha256": "6b911866a2761c1b1272086e93df4458bddc0fac999e443c83b3249eda2b6cdd"
+  },
+  "schemaVersion": 1,
+  "snapshotId": "2026-07-24T14:09:55Z-f59fc0a2c78a"
+}

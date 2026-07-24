@@ -1,0 +1,62 @@
+{
+  "entries": [
+    {
+      "endsAt": null,
+      "formId": "mega",
+      "speciesId": "SALAMENCE",
+      "startsAt": null,
+      "tier": "MEGA"
+    },
+    {
+      "endsAt": null,
+      "formId": "normal",
+      "speciesId": "SOLGALEO",
+      "startsAt": null,
+      "tier": "FIVE"
+    },
+    {
+      "endsAt": null,
+      "formId": "normal",
+      "speciesId": "RATICATE",
+      "startsAt": null,
+      "tier": "THREE"
+    },
+    {
+      "endsAt": null,
+      "formId": "normal",
+      "speciesId": "NIDORINO",
+      "startsAt": null,
+      "tier": "THREE"
+    },
+    {
+      "endsAt": null,
+      "formId": "normal",
+      "speciesId": "GENGAR",
+      "startsAt": null,
+      "tier": "THREE"
+    },
+    {
+      "endsAt": null,
+      "formId": "normal",
+      "speciesId": "WOBBUFFET",
+      "startsAt": null,
+      "tier": "THREE"
+    },
+    {
+      "endsAt": null,
+      "formId": "normal",
+      "speciesId": "PIKACHU",
+      "startsAt": null,
+      "tier": "ONE"
+    }
+  ],
+  "generatedAt": "2026-07-24T14:09:55Z",
+  "schemaVersion": 1,
+  "snapshotId": "2026-07-24T14:09:55Z-f59fc0a2c78a",
+  "source": {
+    "retrievedAt": "2026-07-24T14:09:55Z",
+    "sourceHash": "44c8cd49ec172e21fc6291d1e69d9afb5707d6c7f0ead587203c8b9601960f27",
+    "sourceName": "Pokémon GO API",
+    "sourceUrl": "https://pokemon-go-api.github.io/pokemon-go-api/api/raidboss.json"
+  }
+}
