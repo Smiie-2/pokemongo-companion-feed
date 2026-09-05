@@ -1,12 +1,12 @@
 {
-  "upstreamRepository": "https://github.com/PokeMiners/game_masters",
-  "upstreamCommit": "5ac6c0edd9315644d5ead8f45847157126ba73cd",
-  "retrievalDate": "2026-07-12",
-  "importer": "importer/src/main/java/org/gocompanion/importer/GameDataImporter.java",
-  "importerVersion": "2.3.0",
-  "normalizedDataHash": "677a87fa8e4ff5a8811cb93f45c2132218252c3b05fd8b4dc285e87e65da86b9",
-  "bundledFileHash": "779cb8f476e356be4de886ac5d60300227ae1601d90c3e4490b49b4df73e00e3",
   "attribution": "Derived from PokeMiners Game Master data; game content remains property of its respective owners.",
-  "included": "Normalized textual and statistical reference data only.",
-  "excluded": "Artwork, icons, models, audio, raw assets, encounter geometry, and UI templates."
+  "bundledFileHash": "3bd68ff807d6317659d3fd99ad2918ef54172c6e3adeef47843b2c6a17296f62",
+  "importer": "tools/import_game_data.py",
+  "importerVersion": "3.0.0",
+  "normalizedDataHash": "3f25dae241a57c2339452eabca6171883ed90bdf96071e202b294a07de3e8c06",
+  "retrievalDate": "2026-09-05",
+  "sourceHash": "5c947ac64d1de8859bea1b3bf044609d74b6e8429d53f8cb1aa30a72a46dce84",
+  "sourceUrl": "https://raw.githubusercontent.com/PokeMiners/game_masters/8e227be44f288d34463e23bf04e9b564d3c16f79/latest/latest.json",
+  "upstreamCommit": "8e227be44f288d34463e23bf04e9b564d3c16f79",
+  "upstreamRepository": "https://github.com/PokeMiners/game_masters"
 }

@@ -20,7 +20,6 @@ USER_AGENT = "pokemongo-companion-feed/1.0 (+https://github.com/Smiie-2/pokemong
 # Provider recommendations that the pinned bundled Game Master cannot represent at all. These
 # variants remain explicitly unranked; any new unresolved move still aborts publication.
 PINNED_GAME_DATA_MOVE_GAPS = {
-    "DYNAMAX_CANNON",
     "GLAIVE_RUSH",
     "PLASMA_FISTS",
     "SNIPE_SHOT",
