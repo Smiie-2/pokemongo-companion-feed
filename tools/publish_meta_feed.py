@@ -187,6 +187,9 @@ def pokebattler_rows(raw: bytes, game: GameIndex) -> list[dict]:
             if len(move_ids) == 2:
                 break
         if len(move_ids) != 2:
+            if any(normalized(move_id) in normalized(move_words)
+                   for move_id in PINNED_GAME_DATA_MOVE_GAPS):
+                continue
             raise RuntimeError(f"Unresolved Pokebattler moves at rank {rank}: {cells[2]}")
         key = (species["speciesId"], species["formId"], variant)
         if key in seen:
